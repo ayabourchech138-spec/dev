@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f0f5ff;
+    text-align: center;
+}
+header , footer {
+    background: #082b50;
+    color:white;
+    padding: 20px;
+}
+ a {
+    color: white;
+    margin: 15px;
+ }
+ #home {
+    background: #082b50;
+    padding: 50px;
+ }
+ h2 {
+    color:aquamarine;
+ }
+ .service {
+    display: flex;
+    justify-content: white;
+    gap: 15px ;
+ }
+ .service div {
+    background: #f0f5ff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+ }
+ input, textarea {
+    display: block;
+    margin: 10px auto;
+padding: 10px;
+ }
+ button {
+    background: #082b50;
+    color: azure;
+    padding: 10px 25px;
+    border: 0;
+    border-radius: 10px;
+ }
